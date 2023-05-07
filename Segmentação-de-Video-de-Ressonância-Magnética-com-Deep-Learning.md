@@ -30,7 +30,7 @@ https://youtu.be/HNZCXewb9UE
 Os resultados adquiridos nesse experimento, proporcionam parâmetros otimistas para implementações futuras, visando a continuidade do projeto, pode-se aplicar os conhecimentos teóricos e práticos adquiridos pelo experimento, na implementação de um modelo de segmentação em conjuntos de vídeo de ressonância magnética, possibilitando criar um modelo que análise arquivos em vídeo junto com a adição de novas classes, como a implementação da segmentação do trato vocal como um todo.
 
 ## Documentação Adicional
-Caso necessite de conhecimentos mais profundos do projeto sugiro a leitura do documento anexado, sendo o trabalho de TCC do autor, sendo implementação de um projeto semelhante a este, no entanto sendo uma aplicação em Imagens de Ressonância Magnética, além de possuir uma visão mais detalhada das metodologias adotadas para implementação do projeto, uma ampla base teórica, explicações acerca das implementações adotadas e melhores métricas de avaliação de modelo.
+Caso necessite de conhecimentos mais profundos sobre a temática sugiro a leitura do documento anexado, se tratando do TCC do autor, que visa uma implementação de projeto semelhante a este, no entanto sendo uma aplicação em Imagens de Ressonância Magnética, além de possuir uma visão mais detalhada das metodologias adotadas para implementação do projeto, uma ampla base teórica, explicações acerca das implementações adotadas e melhores métricas de avaliação de modelo.
 
 ### Anexos
 
