@@ -21,6 +21,10 @@ Figura 02 mostra as métricas de erro na etapa de treinamento.
 
 Figura 02 - Erro por Épocas
 
+Abaixo temos uma demonstração da segmentação feita pelo modelo.
+
+https://youtu.be/HNZCXewb9UE
+
 ## Conclusão
 
 Os resultados adquiridos nesse experimento, proporcionam parâmetros otimistas para implementações futuras, visando a continuidade do projeto, pode-se aplicar os conhecimentos teóricos e práticos adquiridos pelo experimento, na implementação de um modelo de segmentação em conjuntos de vídeo de ressonância magnética, possibilitando criar um modelo que análise arquivos em vídeo junto com a adição de novas classes, como a implementação da segmentação do trato vocal como um todo.
