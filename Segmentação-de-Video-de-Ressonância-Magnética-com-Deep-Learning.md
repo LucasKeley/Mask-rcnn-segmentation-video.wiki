@@ -23,7 +23,7 @@ Figura 02 - Erro por Épocas
 
 Abaixo temos uma demonstração da segmentação feita pelo modelo.
 
-https://youtu.be/HNZCXewb9UE
+https://youtu.be/xkz00NxZYTk?si=XbpPDZuIkgKNEBO6
 
 ## Conclusão
 
